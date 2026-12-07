@@ -192,11 +192,11 @@ export default function AtmosphereSection() {
       link: "https://www.esforma.fr/"
     },
     {
-      title: "MASTORE - Module Statistiques ERP",
-      description: "Mastore est un bureau d'études et de maîtrise d’œuvre spécialisé dans la création et la maintenance de réseaux de magasins.",
-      imageSrc: "/images/stuff/mastore_miniature.png",
-      tags: ["Go", "PostgreSQL", "React", "CI/CD", "Docker"],
-      link: "https://mastore.vercel.app/"
+      title: "3D gestion",
+      description: "Application de suivi de prospects (CRM) avec une interface en 3D : agenda, relances, chiffres clés et scène interactive.",
+      imageSrc: "/images/stuff/3dgestion_miniature.png",
+      tags: ["React", "Three.js", "TypeScript", "Express", "PostgreSQL", "Docker"],
+      link: "https://yonkodemogestion.duckdns.org/"
     }
     ,
     {

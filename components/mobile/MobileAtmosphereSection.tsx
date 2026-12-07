@@ -15,12 +15,12 @@ const PROJECTS = [
     link: 'https://www.esforma.fr/',
   },
   {
-    title: 'MASTORE',
-    type: 'Pro',
-    description: 'Module statistiques de l’ERP d’un bureau d’études spécialisé dans les réseaux de magasins.',
-    imageSrc: '/images/stuff/mastore_miniature.png',
-    tags: ['Go', 'PostgreSQL', 'React', 'CI/CD', 'Docker'],
-    link: 'https://mastore.vercel.app/',
+    title: '3D gestion',
+    type: 'Perso',
+    description: 'CRM de suivi de prospects avec une interface en 3D.',
+    imageSrc: '/images/stuff/3dgestion_miniature.png',
+    tags: ['React', 'Three.js', 'TypeScript', 'Express', 'PostgreSQL'],
+    link: 'https://yonkodemogestion.duckdns.org/',
   },
   {
     title: 'Booki',
