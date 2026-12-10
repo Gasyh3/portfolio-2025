@@ -194,7 +194,7 @@ export default function AtmosphereSection() {
     {
       title: "3D gestion",
       description: "Application de suivi de prospects (CRM) avec une interface en 3D : agenda, relances, chiffres clés et scène interactive.",
-      imageSrc: "/images/stuff/3dgestion_miniature.png",
+      imageSrc: "/images/stuff/3dgestion_miniature.webp",
       tags: ["React", "Three.js", "TypeScript", "Express", "PostgreSQL", "Docker"],
       link: "https://yonkodemogestion.duckdns.org/"
     }
