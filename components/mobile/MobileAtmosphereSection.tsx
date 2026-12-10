@@ -18,7 +18,7 @@ const PROJECTS = [
     title: '3D gestion',
     type: 'Perso',
     description: 'CRM de suivi de prospects avec une interface en 3D.',
-    imageSrc: '/images/stuff/3dgestion_miniature.webp',
+    imageSrc: '/images/stuff/3dgestion_miniature.png',
     tags: ['React', 'Three.js', 'TypeScript', 'Express', 'PostgreSQL'],
     link: 'https://yonkodemogestion.duckdns.org/',
   },
