@@ -192,34 +192,19 @@ export default function AtmosphereSection() {
       link: "https://www.esforma.fr/"
     },
     {
+      title: "Bérengier Architecture",
+      description: "Site vitrine d'un architecte d'intérieur : réalisations résidentielles et cabinets médicaux.",
+      imageSrc: "/images/stuff/berengier_architecture_miniature.png",
+      tags: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+      link: "https://www.berengier-architecture.fr/"
+    },
+    {
       title: "3D gestion",
       description: "Application de suivi de prospects (CRM) avec une interface en 3D : agenda, relances, chiffres clés et scène interactive.",
       imageSrc: "/images/stuff/3dgestion_miniature.png",
       tags: ["React", "Three.js", "TypeScript", "Express", "PostgreSQL", "Docker"],
       link: "https://yonkodemogestion.duckdns.org/"
     }
-    ,
-    {
-      title: "Booki",
-      description: "Projet étudiant de création d'un site de réservation de location de vacances.",
-      imageSrc: "/images/stuff/booki_miniature.png",
-      tags: ["HTML", "Redux"],
-      link: "https://gasyh3.github.io/P2_website/"
-    },
-    {
-      title: "Ohmyfood",
-      description: "Projet étudiant de création d'un site de réservation de restaurant.",
-      imageSrc: "/images/stuff/ohmyfood_miniature.png",
-      tags: ["HTML", "SCSS", "JavaScript"],
-      link: "https://gasyh3.github.io/P3_website/index.html"
-    },
-    {
-      title: "La Chouette Agence",
-      description: "Projet étudiant d'optimisation SEO.",
-      imageSrc: "/images/stuff/chouette_miniature.png",
-      tags: ["SEO", "HTML", "JavaScript", "SCSS"],
-      link: "https://gasyh3.github.io/P4_website/after_optimisation/"
-    }                                         
   ];
 
   return (
